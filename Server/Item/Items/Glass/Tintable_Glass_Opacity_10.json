@@ -1,0 +1,61 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tintable_Glass_Alpha_10.name",
+    "Description": "server.items.Tintable_Glass.description"
+  },
+  "ItemLevel": 1,
+  "Icon": "Icons/ItemsGenerated/Tintable_Glass_Alpha_10.png",
+  "Categories": [
+    "Furniture.Doors"
+  ],
+  "SubCategory": "Tintable Glass",
+  "PlayerAnimationsId": "Block",
+  "Set": "Glass",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Stone",
+        "ItemId": "Tintable_Glass_Opacity_10"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Glass/Glass_Clear_Opacity_10.png"
+      }
+    ],
+    "BlockSoundSetId": "Crystal",
+    "PhysicalMaterialId": "Stone",
+    "ParticleColor": "#eae8e8",
+    "TextureComputedColor": "#EFEFEF",
+    "Tint": [
+      "#ffffff"
+    ],
+    "Opacity": "Transparent",
+    "RequiresAlphaBlending": true,
+    "BiomeTint": 100
+  },
+  "Tags": {
+    "Type": [
+      "Soil"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      339.295,
+      229.107,
+      337.792
+    ],
+    "Translation": [
+      0,
+      -15
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Soft"
+}

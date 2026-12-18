@@ -1,0 +1,18 @@
+{
+  "Group": "com.pseudoelephant",
+  "Name": "Borderless-Glass",
+  "Version": "1.0.0",
+  "Description": "Adds different opacities of transparent glass that can be tinted using the Tint Brush Tool",
+  "Authors": [
+    {
+      "Name": "PseudoAle"
+    }
+  ],
+  "ServerVersion": ">=0.8.3 <0.9.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
