@@ -1,0 +1,21 @@
+{
+  "Children+": [
+    {
+      "Id": "Windows",
+      "Name": "server.ui.itemcategory.windows",
+      "Icon": "Icons/ItemCategories/Window.png",
+      "SubCategories": [
+        {
+          "Id": "Hytale_Windows",
+          "Name": "server.ui.itemcategory.windows.hytale.name",
+          "Order": 10
+        },
+        {
+          "Id": "Borderless_Glass",
+          "Name": "server.ui.itemcategory.windows.borderlessglass.name",
+          "Order": 20
+        }
+      ]
+    }
+  ]
+}
