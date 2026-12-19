@@ -1,16 +1,16 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Tintable_Glass_Shaded.name",
+    "Name": "server.items.Tintable_Glass_Muted.name",
     "Description": "server.items.Tintable_Glass.description"
   },
   "ItemLevel": 20,
-  "Icon": "Icons/ItemsGenerated/Tintable_Glass_Shaded.png",
+  "Icon": "Icons/ItemsGenerated/Tintable_Glass_Muted.png",
   "Categories": [
     "Furniture.Windows"
   ],
   "SubCategory": "Borderless_Glass",
   "PlayerAnimationsId": "Block",
-  "Set": "Glass",
+  "Set": "Borderless_Glass_Tintable",
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Cube",
@@ -19,14 +19,14 @@
     "Gathering": {
       "Breaking": {
         "GatherType": "Rocks",
-        "ItemId": "Borderless_Tintable_Glass_Shaded"
+        "ItemId": "Borderless_Tintable_Glass_Muted"
       }
     },
     "BlockParticleSetId": "Borderless_Glass",
     "Textures": [
       {
         "Weight": 1,
-        "All": "BlockTextures/Glass/Glass_Shaded.png"
+        "All": "BlockTextures/Glass/Glass_Muted.png"
       }
     ],
     "BlockSoundSetId": "Crystal",

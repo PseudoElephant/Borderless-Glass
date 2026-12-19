@@ -10,7 +10,7 @@
   ],
   "SubCategory": "Borderless_Glass",
   "PlayerAnimationsId": "Block",
-  "Set": "Glass",
+  "Set": "Borderless_Glass_Tintable",
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Cube",

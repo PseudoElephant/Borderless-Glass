@@ -1,6 +1,6 @@
 items.Tintable_Glass.description = Borderless glass which tints itself to the biome color.
 items.Tintable_Glass_Clear.name = Borderless Tintable Glass Clear
-items.Tintable_Glass_Shaded.name = Borderless Tintable Glass Shaded
+items.Tintable_Glass_Muted.name = Borderless Tintable Glass Muted
 items.Tintable_Glass_Opaque.name = Borderless Tintable Glass Opaque
 
 ui.itemcategory.windows = Windows
