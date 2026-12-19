@@ -1,0 +1,6 @@
+{
+  "Particles": {
+    "Hit": "Block_Hit_Borderless_Glass",
+    "Break": "Block_Break_Borderless_Glass"
+  }
+}

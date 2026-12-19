@@ -3,7 +3,7 @@
     "Name": "server.items.Tintable_Glass_Clear.name",
     "Description": "server.items.Tintable_Glass.description"
   },
-  "ItemLevel": 3,
+  "ItemLevel": 10,
   "Icon": "Icons/ItemsGenerated/Tintable_Glass_Clear.png",
   "Categories": [
     "Furniture.Windows"
@@ -18,11 +18,11 @@
     "Flags": {},
     "Gathering": {
       "Breaking": {
-        "GatherType": "Stone",
+        "GatherType": "Rocks",
         "ItemId": "Borderless_Tintable_Glass_Clear"
       }
     },
-    "BlockParticleSetId": "Stone",
+    "BlockParticleSetId": "Borderless_Glass",
     "Textures": [
       {
         "Weight": 1,
