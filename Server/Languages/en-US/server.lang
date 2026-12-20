@@ -3,10 +3,6 @@ items.Tintable_Glass_Clear.name = Borderless Tintable Glass Clear
 items.Tintable_Glass_Muted.name = Borderless Tintable Glass Muted
 items.Tintable_Glass_Opaque.name = Borderless Tintable Glass Opaque
 
-ui.itemcategory.windows = Windows
-ui.itemcategory.windows.hytale.name = Hytale Windows
-ui.itemcategory.windows.borderlessglass.name = Borderless Glass
-items.Borderless_Glass_Colored.description = Borderless colored glass.
 items.Borderless_Red_Glass_Clear.name = Borderless Red Glass Clear
 items.Borderless_Pink_Glass_Clear.name = Borderless Pink Glass Clear
 items.Borderless_Purple_Glass_Clear.name = Borderless Purple Glass Clear
@@ -49,3 +45,7 @@ items.Borderless_Orange_Glass_Opaque.name = Borderless Orange Glass Opaque
 items.Borderless_Black_Glass_Opaque.name = Borderless Black Glass Opaque
 items.Borderless_Gray_Glass_Opaque.name = Borderless Gray Glass Opaque
 items.Borderless_White_Glass_Opaque.name = Borderless White Glass Opaque
+
+ui.itemcategory.windows = Windows
+ui.itemcategory.windows.hytale.name = Hytale Windows
+ui.itemcategory.windows.borderlessglass.name = Borderless Glass

@@ -1,7 +1,6 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Borderless_White_Glass_Clear.name",
-    "Description": "server.items.Borderless_Glass_Colored.description"
+    "Name": "server.items.Borderless_White_Glass_Clear.name"
   },
   "ItemLevel": 10,
   "Icon": "Icons/ItemsGenerated/Borderless_White_Glass_Clear.png",
