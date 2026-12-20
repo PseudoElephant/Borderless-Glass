@@ -2,7 +2,7 @@
   "Group": "com.pseudoelephant",
   "Name": "Borderless-Glass",
   "Version": "1.0.0",
-  "Description": "Adds different opacities of transparent glass that can be tinted using the Tint Brush Tool",
+  "Description": "Adds different colors of borderless glass to Hytale, including one that can be tinted using the Tint Brush Tool.",
   "Authors": [
     {
       "Name": "PseudoAle"
