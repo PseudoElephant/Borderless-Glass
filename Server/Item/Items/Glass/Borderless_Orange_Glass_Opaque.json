@@ -5,7 +5,7 @@
   },
   "ItemLevel": 30,
   "Icon": "Icons/ItemsGenerated/Borderless_Orange_Glass_Opaque.png",
-  "Set": "Borderless_Glass_Orange",
+  "Set": "Borderless_Glass_B_Orange",
   "BlockType": {
     "Gathering": {
       "Breaking": {

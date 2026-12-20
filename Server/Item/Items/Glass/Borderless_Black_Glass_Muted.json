@@ -5,7 +5,7 @@
   },
   "ItemLevel": 20,
   "Icon": "Icons/ItemsGenerated/Borderless_Black_Glass_Muted.png",
-  "Set": "Borderless_Glass_Black",
+  "Set": "Borderless_Glass_N_Black",
   "BlockType": {
     "Gathering": {
       "Breaking": {

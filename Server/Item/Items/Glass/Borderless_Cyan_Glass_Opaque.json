@@ -5,7 +5,7 @@
   },
   "ItemLevel": 30,
   "Icon": "Icons/ItemsGenerated/Borderless_Cyan_Glass_Opaque.png",
-  "Set": "Borderless_Glass_Cyan",
+  "Set": "Borderless_Glass_G_Cyan",
   "BlockType": {
     "Gathering": {
       "Breaking": {

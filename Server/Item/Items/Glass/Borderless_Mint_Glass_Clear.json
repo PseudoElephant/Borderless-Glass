@@ -4,7 +4,7 @@
     "Name": "server.items.Borderless_Mint_Glass_Clear.name"
   },
   "Icon": "Icons/ItemsGenerated/Borderless_Mint_Glass_Clear.png",
-  "Set": "Borderless_Glass_Mint",
+  "Set": "Borderless_Glass_F_Mint",
   "BlockType": {
     "Gathering": {
       "Breaking": {

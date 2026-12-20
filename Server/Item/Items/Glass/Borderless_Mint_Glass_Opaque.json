@@ -5,7 +5,7 @@
   },
   "ItemLevel": 30,
   "Icon": "Icons/ItemsGenerated/Borderless_Mint_Glass_Opaque.png",
-  "Set": "Borderless_Glass_Mint",
+  "Set": "Borderless_Glass_F_Mint",
   "BlockType": {
     "Gathering": {
       "Breaking": {

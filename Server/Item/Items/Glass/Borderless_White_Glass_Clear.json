@@ -10,7 +10,7 @@
   ],
   "SubCategory": "Borderless_Glass",
   "PlayerAnimationsId": "Block",
-  "Set": "Borderless_Glass_White",
+  "Set": "Borderless_Glass_L_White",
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Cube",

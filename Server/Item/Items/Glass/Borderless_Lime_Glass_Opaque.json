@@ -5,7 +5,7 @@
   },
   "ItemLevel": 30,
   "Icon": "Icons/ItemsGenerated/Borderless_Lime_Glass_Opaque.png",
-  "Set": "Borderless_Glass_Lime",
+  "Set": "Borderless_Glass_D_Lime",
   "BlockType": {
     "Gathering": {
       "Breaking": {

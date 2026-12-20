@@ -4,7 +4,7 @@
     "Name": "server.items.Borderless_Pink_Glass_Clear.name"
   },
   "Icon": "Icons/ItemsGenerated/Borderless_Pink_Glass_Clear.png",
-  "Set": "Borderless_Glass_Pink",
+  "Set": "Borderless_Glass_K_Pink",
   "BlockType": {
     "Gathering": {
       "Breaking": {

@@ -5,7 +5,7 @@
   },
   "ItemLevel": 20,
   "Icon": "Icons/ItemsGenerated/Borderless_Red_Glass_Muted.png",
-  "Set": "Borderless_Glass_Red",
+  "Set": "Borderless_Glass_A_Red",
   "BlockType": {
     "Gathering": {
       "Breaking": {
