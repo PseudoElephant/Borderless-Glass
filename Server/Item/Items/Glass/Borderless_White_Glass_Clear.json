@@ -11,6 +11,24 @@
   "SubCategory": "Borderless_Glass",
   "PlayerAnimationsId": "Block",
   "Set": "Borderless_Glass_L_White",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Sands",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Borderless_Glass"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  },
   "BlockType": {
     "Material": "Solid",
     "DrawType": "Cube",

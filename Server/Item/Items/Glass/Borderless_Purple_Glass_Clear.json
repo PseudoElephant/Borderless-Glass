@@ -15,5 +15,23 @@
     "Tint": [
       "#9800ff"
     ]
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Sands",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Borderless_Glass"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
   }
 }

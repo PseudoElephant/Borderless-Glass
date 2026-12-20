@@ -19,5 +19,23 @@
         "All": "BlockTextures/Glass/Glass_Muted.png"
       }
     ]
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Sands",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Borderless_Glass"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
   }
 }
