@@ -16,5 +16,5 @@
   "LoadBefore": {},
   "DisabledByDefault": false,
   "IncludesAssetPack": false,
-  "SubPlugins": [  ]
+  "SubPlugins": []
 }

@@ -33,7 +33,9 @@
     "PhysicalMaterialId": "Stone",
     "ParticleColor": "#eae8e8",
     "TextureComputedColor": "#EFEFEF",
-    "Tint": ["#ffffff"],
+    "Tint": [
+      "#ffffff"
+    ],
     "Opacity": "Transparent",
     "RequiresAlphaBlending": true
   },
@@ -56,5 +58,3 @@
   },
   "ItemSoundSetId": "ISS_Blocks_Soft"
 }
-
-

@@ -1,61 +1,25 @@
 {
+  "Parent": "Borderless_White_Glass_Clear",
   "TranslationProperties": {
     "Name": "server.items.Tintable_Glass_Opaque.name",
     "Description": "server.items.Tintable_Glass.description"
   },
   "ItemLevel": 30,
   "Icon": "Icons/ItemsGenerated/Tintable_Glass_Opaque.png",
-  "Categories": [
-    "Furniture.Windows"
-  ],
-  "SubCategory": "Borderless_Glass",
-  "PlayerAnimationsId": "Block",
-  "Set": "Borderless_Glass_Tintable",
+  "Set": "Glass",
   "BlockType": {
-    "Material": "Solid",
-    "DrawType": "Cube",
-    "Group": "Stone",
-    "Flags": {},
     "Gathering": {
       "Breaking": {
         "GatherType": "Rocks",
         "ItemId": "Borderless_Tintable_Glass_Opaque"
       }
     },
-    "BlockParticleSetId": "Borderless_Glass",
     "Textures": [
       {
         "Weight": 1,
         "All": "BlockTextures/Glass/Glass_Opaque.png"
       }
     ],
-    "BlockSoundSetId": "Crystal",
-    "PhysicalMaterialId": "Stone",
-    "ParticleColor": "#eae8e8",
-    "TextureComputedColor": "#EFEFEF",
-    "Tint": [
-      "#ffffff"
-    ],
-    "Opacity": "Transparent",
-    "RequiresAlphaBlending": true,
     "BiomeTint": 100
-  },
-  "Tags": {
-    "Type": [
-      "Soil"
-    ]
-  },
-  "IconProperties": {
-    "Scale": 0.5,
-    "Rotation": [
-      339.295,
-      229.107,
-      337.792
-    ],
-    "Translation": [
-      0,
-      -15
-    ]
-  },
-  "ItemSoundSetId": "ISS_Blocks_Soft"
+  }
 }

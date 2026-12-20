@@ -1,60 +1,19 @@
 {
+  "Parent": "Borderless_White_Glass_Clear",
   "TranslationProperties": {
-    "Name": "server.items.Borderless_Yellow_Glass_Clear.name",
-    "Description": "server.items.Borderless_Glass_Colored.description"
+    "Name": "server.items.Borderless_Yellow_Glass_Clear.name"
   },
-  "ItemLevel": 10,
   "Icon": "Icons/ItemsGenerated/Borderless_Yellow_Glass_Clear.png",
-  "Categories": [
-    "Furniture.Windows"
-  ],
-  "SubCategory": "Borderless_Glass",
-  "PlayerAnimationsId": "Block",
   "Set": "Borderless_Glass_Yellow",
   "BlockType": {
-    "Material": "Solid",
-    "DrawType": "Cube",
-    "Group": "Stone",
-    "Flags": {},
     "Gathering": {
       "Breaking": {
         "GatherType": "Rocks",
         "ItemId": "Borderless_Yellow_Glass_Clear"
       }
     },
-    "BlockParticleSetId": "Borderless_Glass",
-    "Textures": [
-      {
-        "Weight": 1,
-        "All": "BlockTextures/Glass/Glass_Clear.png"
-      }
-    ],
-    "BlockSoundSetId": "Crystal",
-    "PhysicalMaterialId": "Stone",
-    "ParticleColor": "#eae8e8",
-    "TextureComputedColor": "#EFEFEF",
-    "Tint": ["#fffb00"],
-    "Opacity": "Transparent",
-    "RequiresAlphaBlending": true
-  },
-  "Tags": {
-    "Type": [
-      "Soil"
+    "Tint": [
+      "#fffb00"
     ]
-  },
-  "IconProperties": {
-    "Scale": 0.5,
-    "Rotation": [
-      339.295,
-      229.107,
-      337.792
-    ],
-    "Translation": [
-      0,
-      -15
-    ]
-  },
-  "ItemSoundSetId": "ISS_Blocks_Soft"
+  }
 }
-
-
